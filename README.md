@@ -6,6 +6,7 @@
 
 - 🌱 Currently learning and exploring new technologies.
 - 🔭 Working on personal coding projects to enhance proficiency.
+- Fascinated by how mathematics, science and programming connects.
 
 ### Programming Languages  and Tools:
 
