@@ -8,7 +8,7 @@
 - 🔭 Working on personal coding projects to enhance proficiency.
 - Fascinated by how mathematics, science and programming connects.
 
-- Checkout my _Portfolio Website_ [**here**](https://glitterb.github.io).
+- Checkout my _Portfolio Website_ [**here**](https://rushikeshpkulkarni.github.io).
 
 
 ### Programming Languages  and Tools:
